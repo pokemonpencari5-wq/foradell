@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎂 Happy Birthday Adelia 🎂</h1>
+
+<!-- Musik -->
+<audio id="music" autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Buku -->
+<div class="book">
+  <div class="page"><img src="foto/1.jpg"></div>
+  <div class="page"><img src="foto/2.jpg"></div>
+  <div class="page"><img src="foto/3.jpg"></div>
+  <div class="page"><img src="foto/4.jpg"></div>
+</div>
+
+<button onclick="nextPage()">Buka Halaman 📖</button>
+
+<p id="text"></p>
+
+<!-- confetti -->
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
